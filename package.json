@@ -1,0 +1,23 @@
+{
+  "name": "envcheck-lite",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI tool to validate .env files against .env.example.",
+  "main": "index.js",
+  "bin": {
+    "envcheck": "./index.js"
+  },
+  "scripts": {
+    "check": "node index.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "cli",
+    "validation",
+    "devops"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
